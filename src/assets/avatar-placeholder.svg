@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480" fill="none" role="img" aria-label="Ahmad software engineer illustrated portrait placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161922" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+    <radialGradient id="innerGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#EB3B4E" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#EB3B4E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EB3B4E" />
+      <stop offset="100%" stop-color="#F25C54" />
+    </linearGradient>
+  </defs>
+
+  <rect width="440" height="480" rx="48" fill="url(#bgGrad)" />
+  <rect width="440" height="480" rx="48" fill="url(#innerGlow)" />
+  <circle cx="350" cy="95" r="72" fill="#F25C54" fill-opacity="0.14" />
+  <circle cx="85" cy="390" r="90" fill="#EB3B4E" fill-opacity="0.12" />
+
+  <!-- Subtle code motif lines -->
+  <rect x="44" y="52" width="96" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.10" />
+  <rect x="44" y="72" width="64" height="10" rx="5" fill="#EB3B4E" fill-opacity="0.45" />
+
+  <!-- Stylized developer silhouette / portrait frame -->
+  <path d="M96 480C96 385 150 332 220 332C290 332 344 385 344 480H96Z" fill="#1F2430" />
+  <path d="M172 336L220 388L268 336" fill="#0B0D11" fill-opacity="0.85" />
+  <path d="M188 332H252V358C252 375.673 237.673 390 220 390C202.327 390 188 375.673 188 358V332Z" fill="#E8B9AA" />
+
+  <!-- Head & hair -->
+  <ellipse cx="220" cy="236" rx="68" ry="82" fill="#F0C7B8" />
+  <path d="M150 222C150 165 180 132 224 132C268 132 292 162 290 218C276 186 248 176 218 178C188 180 164 196 150 222Z" fill="#181C26" />
+
+  <!-- Minimal glasses accent -->
+  <rect x="174" y="218" width="38" height="24" rx="8" stroke="#0B0D11" stroke-width="4" fill="#FFFFFF" fill-opacity="0.16" />
+  <rect x="228" y="218" width="38" height="24" rx="8" stroke="#0B0D11" stroke-width="4" fill="#FFFFFF" fill-opacity="0.16" />
+  <line x1="212" y1="229" x2="228" y2="229" stroke="#0B0D11" stroke-width="4" />
+
+  <!-- Friendly smile -->
+  <path d="M204 274C214 283 228 283 238 274" stroke="#EB3B4E" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Floating monogram badge -->
+  <rect x="292" y="378" width="112" height="58" rx="16" fill="#141820" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+  <circle cx="318" cy="407" r="10" fill="url(#accentGrad)" />
+  <text x="336" y="405" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="700" font-size="14" fill="#F8FAFC">Ahmad</text>
+  <text x="336" y="422" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" fill="#94A3B8">SE @ NUML</text>
+</svg>

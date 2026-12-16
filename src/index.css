@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0B0D11;
+  --color-surface: #141820;
+  --color-surface-soft: #1B202B;
+  --color-primary: #EB3B4E;
+  --color-primary-dark: #F25C54;
+  --color-accent: #F25C54;
+  --color-text: #F8FAFC;
+  --color-muted: #94A3B8;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #0B0D11;
+  --surface: #141820;
+  --surface-soft: #1B202B;
+  --primary: #EB3B4E;
+  --primary-dark: #F25C54;
+  --accent: #F25C54;
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+  --border: rgba(255, 255, 255, 0.08);
+  --shadow-red: 0 12px 32px -8px rgba(0, 0, 0, 0.55), 0 0 24px -10px rgba(235, 59, 78, 0.14);
+  --shadow-red-strong: 0 20px 44px -10px rgba(0, 0, 0, 0.72), 0 0 32px -8px rgba(235, 59, 78, 0.24);
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background-color: rgba(235, 59, 78, 0.28);
+  color: #F8FAFC;
+}
+
+/* Visible accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Soft dark shadows with subtle crimson rim */
+.shadow-red-soft {
+  box-shadow: var(--shadow-red);
+}
+
+.shadow-red-glow {
+  box-shadow: var(--shadow-red-strong);
+}
+
+/* Gradient accents (coral-red brand accent) */
+.gradient-text {
+  background: linear-gradient(135deg, #EB3B4E 0%, #F25C54 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, #EB3B4E 0%, #F25C54 100%);
+}
+
+/* Continuous Deep Obsidian 40px subtle grid overlay */
+.bg-obsidian-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Ambient radial crimson glow */
+.ambient-crimson-glow {
+  background: radial-gradient(circle, rgba(235, 59, 78, 0.13) 0%, transparent 60%);
+}
+
+/* Services dark crimson-tinted glass CTA */
+.cta-crimson-glass {
+  background: linear-gradient(135deg, rgba(235, 59, 78, 0.14), rgba(20, 24, 32, 0.95));
+  border: 1px solid rgba(235, 59, 78, 0.3);
+}
+
+/* Infinite marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}
