@@ -3,6 +3,8 @@ import lmspic from '../assets/lms.png';
 import retailpic from '../assets/retail-system.png';
 import industrial from '../assets/industrial.png';
 import ecom from '../assets/e.jfif';
+import my_cv from '../assets/ahmad_cv.pdf';
+
 
 /**
  * CENTRALIZED PORTFOLIO DATA
@@ -49,7 +51,7 @@ export const portfolioData = {
     avatarUrl: avatarPlaceholder,
     avatarAlt: 'Portrait of Ahmad, Software Engineer',
     // TODO: Place your actual CV PDF in public/ahmad-cv.pdf and keep this path (or link to Google Drive)
-    cvUrl: '/ahmad-cv.pdf',
+    cvUrl: my_cv,
     // TODO: Replace with your real Fiverr profile or gig URL
     fiverrUrl: 'https://www.fiverr.com/ahmad_dev_placeholder',
     stats: [
